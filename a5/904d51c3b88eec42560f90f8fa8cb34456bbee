@@ -1,0 +1,35 @@
+MANIFEST.in
+  s_c5abdd8a7987f9::t_9ee503be11617e 7
+README.md
+  s_c5abdd8a7987f9::t_9f4a57386a5019 15,66-89,183,206
+cula/kda/chunk_bwd.py
+  s_c5abdd8a7987f9::t_5ee749d8b3a545 1-8
+cula/kda/chunk_fwd.py
+  s_c5abdd8a7987f9::t_024092546c3a84 1-8
+cula/kda/cp.py
+  s_c5abdd8a7987f9::t_80e3035f76d472 1-9
+cula_training/__init__.py
+  s_c5abdd8a7987f9::t_492f54afd36eaf 1-24
+pyproject.toml
+  s_c5abdd8a7987f9::t_6da4ed1139a2cc 21-22,41
+setup.py
+  s_c5abdd8a7987f9::t_b73337b5794c73 5
+tests/test_kda_training_api.py
+  s_c5abdd8a7987f9::t_269348cbd1331c 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "a5904d51c3b88eec42560f90f8fa8cb34456bbee",
+  "prompts": {},
+  "sessions": {
+    "s_c5abdd8a7987f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2976c-52cc-7c93-9380-7374bf09c61a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "南霄 <nanxiao.zy@antgroup.com>"
+    }
+  }
+}
